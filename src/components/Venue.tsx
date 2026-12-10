@@ -15,7 +15,7 @@ export default function Venue({ onBack }: Props) {
       <h2 className="section__title">Venue</h2>
 
       <div className="venue">
-        <p className="eyebrow">Walima · Saturday, 26 December</p>
+        <p className="eyebrow">Valima · Saturday, 26 December</p>
         <h3 className="venue__name">{invite.venueName}</h3>
         <p className="venue__addr">{invite.venueAddressFull}</p>
 

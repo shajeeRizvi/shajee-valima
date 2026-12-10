@@ -128,7 +128,7 @@ export default function Hero({ onNext, active }: Props) {
       {/* Text */}
       <div className="hero__content">
         <p className="hero__bismillah arabic">{invite.bismillah}</p>
-        <p className="hero__eyebrow">The Walima of</p>
+        <p className="hero__eyebrow">The Valima of</p>
         <h1 className="hero__name script hero__name--1">{invite.groom}</h1>
         <span className="hero__amp script">&amp;</span>
         <h1 className="hero__name script hero__name--2">{invite.bride}</h1>

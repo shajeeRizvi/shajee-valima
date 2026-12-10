@@ -4,7 +4,7 @@ import Ornament from "./Ornament";
 export default function EventDetails() {
   return (
     <div className="scene__inner">
-      <h2 className="section__title">Walima Reception</h2>
+      <h2 className="section__title">Valima Reception</h2>
       <Ornament />
 
       <article className="card">

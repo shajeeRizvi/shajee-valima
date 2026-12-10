@@ -9,13 +9,13 @@ interface Props {
 // Content of the printed card. Edit here.
 const card = {
   intro: "You are cordially invited to the",
-  event: "Walima",
+  event: "Valima",
   groom: "Shajee Hassan",
   groomParent: "S/O Shams-ul-Hassan Rizvi",
   bride: "Maha Zehra",
   brideParent: "D/O Syed Jawed Ali Rizvi",
-  inshallah: "Inshallah",
-  date: "On Saturday, 26th December 2026",
+  inshallah: "Insh'Allah On",
+  date: "Saturday, 26th December 2026",
   venue: "Eden Banquet",
   address: "Gulshan-e-Azeem Sector 35 A, Scheme 33.",
   program: [

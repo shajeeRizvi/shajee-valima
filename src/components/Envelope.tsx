@@ -20,7 +20,7 @@ export default function Envelope({ opened, onOpen }: Props) {
 
             <div className="env__letter">
               <p className="env__bismillah arabic">{invite.bismillah}</p>
-              <p className="env__eyebrow">The Walima of</p>
+              <p className="env__eyebrow">The Valima of</p>
               <p className="env__names script">
                 {invite.groom.split(" ")[0]} &amp; {invite.bride.split(" ")[0]}
               </p>

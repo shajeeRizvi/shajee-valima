@@ -270,7 +270,7 @@ blockquote {
   box-shadow: 0 4px 10px rgba(80, 60, 20, 0.4),
     inset 0 0 0 2px rgba(255, 255, 255, 0.25);
   color: #6e5115;
-  font-size: calc(var(--w) * 0.088);
+  font-size: calc(var(--w) * 0.05);
   transition: opacity 0.5s ease, transform 0.5s ease;
 }
 .env__letter {

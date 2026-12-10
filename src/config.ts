@@ -33,7 +33,7 @@ export const invite: InviteConfig = {
   hostParents: "Syed Shams-Ul-Hassan Rizvi",
   brideParents: "Mr. & Mrs. Asim Iqbal",
   bismillah: "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-  eventName: "Walima",
+  eventName: "Valima",
   eventDateTime: "2027-01-16T18:00:00+05:00",
   dateLabel: "January 16",
   yearLabel: "2026 · WALIMA",
@@ -47,7 +47,7 @@ export const invite: InviteConfig = {
   quote: "And We created you in pairs.",
   quoteSource: "SURAH AN-NABA 78:8",
   goodToKnow:
-    "The Walima will be held at Deewan-e-Khas (D3 Marquee), Wazirabad Road, opposite Imtiaz Mall, Sialkot. Tap “Get Directions” for the exact location.",
+    "The Valima will be held at Deewan-e-Khas (D3 Marquee), Wazirabad Road, opposite Imtiaz Mall, Sialkot. Tap “Get Directions” for the exact location.",
   hashtag: "#ShajeeAndMaha",
   footerDate: "16 · 01 · 2027 · SIALKOT",
 };6

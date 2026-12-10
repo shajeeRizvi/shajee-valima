@@ -1,4 +1,4 @@
-# Walima Invitation (React + TypeScript + Vite)
+# Valima Invitation (React + TypeScript + Vite)
 
 ```bash
 npm install
