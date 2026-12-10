@@ -3,7 +3,9 @@ import { invite } from "../config";
 
 interface Props {
   onNext: () => void;
-  active: boolean; // true once the curtains start opening
+  active: boolean;
+  playing: boolean;
+  onToggleMusic: () => void;
 }
 
 // Deterministic pseudo-random so petals are stable across renders.

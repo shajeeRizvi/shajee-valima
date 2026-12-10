@@ -50,4 +50,4 @@ export const invite: InviteConfig = {
     "The Walima will be held at Deewan-e-Khas (D3 Marquee), Wazirabad Road, opposite Imtiaz Mall, Sialkot. Tap “Get Directions” for the exact location.",
   hashtag: "#ShajeeAndMaha",
   footerDate: "16 · 01 · 2027 · SIALKOT",
-};
+};6

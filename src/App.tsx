@@ -3,11 +3,7 @@ import Envelope from "./components/Envelope";
 import Curtains, { type CurtainState } from "./components/Curtains";
 import Hero from "./components/Hero";
 import Invitation from "./components/Invitation";
-import ScratchCard from "./components/ScratchCard";
-import Countdown from "./components/Countdown";
-import EventDetails from "./components/EventDetails";
 import Venue from "./components/Venue";
-import Finale from "./components/Finale";
 import Nav from "./components/Nav";
 
 const THEMES = [
@@ -232,7 +228,7 @@ export default function App() {
         <Nav
           index={index}
           total={TOTAL}
-          light={THEMES[index] === "green"}
+          light={THEMES[index] === "sage"}
           onGo={goTo}
         />
       )}
