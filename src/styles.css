@@ -678,6 +678,7 @@ blockquote {
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
   transition: transform 0.25s ease;
   -webkit-tap-highlight-color: transparent;
+  visibility: hidden;
 }
 .hero__music:hover {
   transform: scale(1.08);
@@ -1343,7 +1344,7 @@ blockquote {
   position: absolute;
   left: 0;
   right: 0;
-  bottom: calc(3.5rem + env(safe-area-inset-bottom));
+  bottom: calc(1.5rem + env(safe-area-inset-bottom));
   z-index: 10;
   display: flex;
   justify-content: center;
