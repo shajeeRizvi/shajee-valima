@@ -8,7 +8,7 @@ interface Props {
 
 // Content of the printed card. Edit here.
 const card = {
-  intro: "Ba-Fazl-e-Khuda (SWT), Ba-Waseela-e-Muhammad-o-Aal-e-Muhammad (AS), we cordially invite to the",
+  intro: "Ba-Fazl-e-Khuda (SWT), Ba-Waseela-e-Muhammad-o-Aal-e-Muhammad (AS), we cordially invite you to the",
   event: "Valima Ceremony",
   groom: "Shajee Hassan",
   groomParent: "S/O Shams-ul-Hassan Rizvi",
